@@ -12,7 +12,14 @@ Apply following patch under hardware/interfaces.
          mHal->freeBuffers(buffers);
 
 
-### Patches to fix build failures 
+### Patches to fix build failures
+external/e2fsprogs
+https://android.googlesource.com/platform/external/e2fsprogs/+/7c40d7bc9e89329535fcb566ccd708531d8ea41b
+https://android.googlesource.com/platform/external/e2fsprogs/+/4a9d5f4211818c70a1b2414e3774197386b7f245
+
+external/f2fs-tools
+https://android.googlesource.com/platform/external/f2fs-tools/+/d9853557a25bcf5340c978ea95f2bbb9da18879c
+
 external/fec
 https://android.googlesource.com/platform/external/fec/+/9ebca52566ee5b414f6cc74dd7be46610e49286f
 
