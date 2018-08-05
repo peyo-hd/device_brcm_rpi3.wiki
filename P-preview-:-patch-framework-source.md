@@ -14,7 +14,7 @@ Apply following patch under hardware/interfaces.
 
 ### Patches to fix build failures
 external/e2fsprogs
-https://android.googlesource.com/platform/external/e2fsprogs/+/7c40d7bc9e89329535fcb566ccd708531d8ea41b
+https://android.googlesource.com/platform/external/e2fsprogs/+/019bed178935585d28cf702a8090a5598415312b
 https://android.googlesource.com/platform/external/e2fsprogs/+/4a9d5f4211818c70a1b2414e3774197386b7f245
 
 external/f2fs-tools
