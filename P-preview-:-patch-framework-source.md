@@ -12,6 +12,12 @@ Apply following patch under hardware/interfaces.
          mHal->freeBuffers(buffers);
 
 
-### Apply patch in external/selinux
+### Patches to fix build failures 
+external/fec
+https://android.googlesource.com/platform/external/fec/+/9ebca52566ee5b414f6cc74dd7be46610e49286f
+
+external/selinux
 https://android.googlesource.com/platform/external/selinux/+/b6ef6eb45c134d51c7b99c3f07832d8ef20b493a
+
+
  
