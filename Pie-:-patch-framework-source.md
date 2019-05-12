@@ -15,6 +15,7 @@ Apply following patch under hardware/interfaces.
 ### Limit SurfaceSize in com.android.server.wm.DisplayContent
 
 Since rpi3 max texture size is 2048x2048,
+
 Apply following patch under frameworks/base.
 
     services/core/java/com/android/server/wm/DisplayContent.java
